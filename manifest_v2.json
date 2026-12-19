@@ -1,0 +1,46 @@
+{
+  "item": {
+    "id": "com.linote.qian",
+    "restype": "quick_app",
+    "name": "摇签筒",
+    "description": "一，摇签筒说明\n\n心诚则灵，每日一签。在小米手环上摇签求运势，选一个类别，摇一支签，看今日签级、签文和宜忌。\n\n完全免费，无内购、无广告\n\n二，怎么玩\n\n1. 打开「摇签筒」，顶部选择求签类别：事业 / 财运 / 姻缘 / 健康，选中项高亮。\n2. 点下方「摇一签」按钮，签筒左右晃动并震动，一根签从筒口跳出。\n3. 中央签条竖排显示签级和签号，下方结果卡显示完整信息：\n   - 签级：上上 / 上 / 中 / 下\n   - 签号：第一签至第九十九签\n   - 签文：一句签语\n   - 宜 / 忌：当日提示\n4.想换一支，点「再摇一签」即可重新抽取。",
+    "preview": [
+      "media/1000037622.png",
+      "media/1000037621.png",
+      "media/1000037623.png"
+    ],
+    "icon": "media/1000037620.png",
+    "cover": "media/1000037619.png",
+    "author": [
+      {
+        "name": "Lino99",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "Lino笔记",
+      "url": "https://www.linote.top/",
+      "icon": "note"
+    },
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=g9KFWDqBrinVS2ksSg8dKuOPBiML2I%2BOMWxGE8mg4grT2r1IB6sqLseA5%2BM8htxK&busi_data=eyJncm91cENvZGUiOiI3OTM0NjQ0NTEiLCJ0b2tlbiI6Ik1TQkx4WWlKUDVKdXlOM2xIV0lzdGFJdFFhdGJVUU9Wcy9KOU1INE9oYWVNb2FSQnVCcEpySUsxSC9Pd0l0YnAiLCJ1aW4iOiI5NzEzNzMzMjcifQ%3D%3D&data=T9TIFVkpcRLp5A-_mz0xsWgeho40dk0gKwwqgrt9doZxNaPbkw2rkgbODugv6HAHno5fTEkkUp6wW6tU84SGwA&svctype=4&tempid=h5_group_info",
+      "icon": "chat"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.3",
+      "file_name": "downloads/摇签筒-v1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "1.0.3",
+      "file_name": "downloads/摇签筒-v1.0.3.rpk",
+      "versionCode": 4
+    }
+  },
+  "ext": {}
+}

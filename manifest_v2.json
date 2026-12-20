@@ -7,10 +7,11 @@
     "preview": [
       "media/1000037622.png",
       "media/1000037635.png",
+      "media/1000037636.png",
       "media/1000037638.png"
     ],
     "icon": "media/1000037620.png",
-    "cover": "media/1000037626.png",
+    "cover": "media/1000037635.png",
     "author": [
       {
         "name": "Lino99",
@@ -32,14 +33,14 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.3",
-      "file_name": "downloads/摇签筒-v1.0.3.rpk",
-      "versionCode": 4
+      "version": "1.0.4",
+      "file_name": "downloads/摇签筒-v1.0.4.rpk",
+      "versionCode": 5
     },
     "xmb9p": {
-      "version": "1.0.3",
-      "file_name": "downloads/摇签筒-v1.0.3.rpk",
-      "versionCode": 4
+      "version": "1.0.4",
+      "file_name": "downloads/摇签筒-v1.0.4.rpk",
+      "versionCode": 5
     }
   },
   "ext": {}
